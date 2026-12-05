@@ -1,0 +1,14 @@
+# Your work stays local
+projects/*
+!projects/.gitkeep
+voices/*
+!voices/.gitkeep
+
+# Installed tools and models
+tools/.venv/
+tools/.acestep/
+tools/.models/
+tools/.uv-cache/
+__pycache__/
+.cache/
+.claude/settings.local.json
