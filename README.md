@@ -18,16 +18,15 @@ Tout tourne en local avec des modèles open source : [HyperFrames](https://githu
 
 ## Installation : un seul message
 
-1. Crée un dossier vide, par exemple `Documents\LocalStudio`.
-2. Dans l'app Claude, onglet **Code**, ouvre une session dans ce dossier.
-3. Colle ce message :
+1. Dans l'app Claude, onglet **Code**, ouvre une session dans le dossier où tu veux installer LocalStudio, par exemple `Documents`.
+2. Colle ce message :
 
 ```
-Installe LocalStudio dans ce dossier : si git n'est pas installé, installe-le avec winget (Git.Git). Clone https://github.com/Fleoxi/LocalStudio directement dans ce dossier (git clone https://github.com/Fleoxi/LocalStudio .), puis lance l'installation avec : powershell -ExecutionPolicy Bypass -File tools/setup.ps1 (en arrière-plan, ça prend 15 à 30 minutes). Explique-moi simplement le résultat, puis dis-moi d'ouvrir une nouvelle session dans ce dossier.
+Installe LocalStudio : si git n'est pas installé, installe-le avec winget (Git.Git). Clone https://github.com/Fleoxi/LocalStudio dans un sous-dossier LocalStudio de ce dossier, puis lance depuis ce sous-dossier : powershell -ExecutionPolicy Bypass -File tools/setup.ps1 (en arrière-plan, ça prend 15 à 30 minutes). Explique-moi simplement le résultat, puis dis-moi d'ouvrir une nouvelle session dans le dossier LocalStudio.
 ```
 
-4. Accepte les demandes d'autorisation, puis attends la fin de l'installation.
-5. Ouvre une **nouvelle session** dans le même dossier. C'est prêt.
+3. Accepte les demandes d'autorisation, puis attends la fin de l'installation.
+4. Ouvre une **nouvelle session** dans le dossier `LocalStudio` qui vient d'être créé. C'est prêt.
 
 ## Créer une vidéo
 

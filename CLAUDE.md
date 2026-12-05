@@ -24,7 +24,7 @@ Au début de chaque nouvelle vidéo, demande **le format** : vertical 1080×1920
 | Besoin | Source |
 |---|---|
 | Voix off | `uv run --project tools python tools/tts.py` (Qwen3-TTS, local, FR/EN, clonage). Voir `studio-voice`. |
-| Transcription, sous-titres | `uv run --project tools python tools/transcribe.py <media> --lang fr` → `<media>.words.json`, déjà au format captions de HyperFrames. |
+| Transcription, sous-titres | `uv run --project tools python tools/transcribe.py <media> --lang fr` → `<media>.words.json`, déjà au format captions de HyperFrames. N'utilise jamais `npx hyperframes transcribe` : par défaut, il traduit le français en anglais. Corrige les noms propres mal entendus en reprenant le texte du script. |
 | Musique de fond | GPU NVIDIA : `uv run --project tools/.acestep python tools/music.py "<style>" -d <secondes> -o projects/<nom>/assets/bgm.wav`. Sans GPU : `/media-use` avec Openverse ou les sons fournis. |
 | Effets sonores | `/media-use` (banque fournie, Openverse). |
 | Étalonnage, détourage, mixage | `/media-use`, outils locaux. |
