@@ -1,7 +1,7 @@
 """Voice-over with Qwen3-TTS (FR, EN and 8 more languages).
 
   Cloned or saved voice:  tts.py "Texte" -o out.wav --voice julien
-  Voice from description: tts.py "Texte" -o out.wav --design "voix masculine grave, posée"
+  Voice from description: tts.py "Texte" -o out.wav --design "deep, calm male voice"  (describe in English)
   Save a voice:           tts.py --save-voice julien --ref take.wav [--ref-text "..."]
                           tts.py --save-voice narratrice --design "..."   (designs a sample, keeps it)
 
@@ -48,7 +48,9 @@ def load(kind):
 
 
 def design(text, out):
-    wavs, sr = load("VoiceDesign").generate_voice_design(text=text, language=lang, instruct=a.design)
+    # Without an explicit native-accent clause the designed voice drifts to an English accent in French.
+    instruct = f"{a.design}. Native {lang} speaker with a natural {lang} accent, no foreign accent."
+    wavs, sr = load("VoiceDesign").generate_voice_design(text=text, language=lang, instruct=instruct)
     sf.write(out, wavs[0], sr)
 
 

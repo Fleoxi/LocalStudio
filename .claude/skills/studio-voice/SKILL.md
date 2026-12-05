@@ -17,7 +17,9 @@ Clone uniquement la voix de l'utilisateur, ou celle d'une personne qui a donné 
 
 ## Créer une voix sans enregistrement
 
-`T/tts.py --save-voice narratrice --design "voix féminine chaleureuse, la trentaine, débit posé" --lang fr`
+`T/tts.py --save-voice narratrice --design "a woman in her thirties, warm and calm voice, steady pace" --lang fr`
+
+**Écris toujours la description en anglais.** Le script ajoute lui-même « locuteur natif, sans accent étranger » dans la langue choisie. Une description écrite en français donnait un accent anglais.
 La voix est figée dans `voices/narratrice/` : elle restera identique d'une vidéo à l'autre.
 
 ## Générer une narration
@@ -26,4 +28,5 @@ La voix est figée dans `voices/narratrice/` : elle restera identique d'une vid�
 
 - Au-delà d'environ 1 minute, découpe le texte par scène ou par paragraphe : un fichier par scène. Ça stabilise la voix et permet de refaire un seul passage.
 - Pour caler les sous-titres sur la voix : `T/transcribe.py projects/<nom>/assets/voice.wav --lang fr`.
+- **Vérifie la prononciation en transcrivant chaque réplique** et compare au script. Les sigles et les noms de marque sont souvent mal lus (« FiveM » devenait « 5 a.m. », « Cfx.re » devenait « cfx ree »). Corrige en écrivant le mot comme il se prononce (« Five-M ») ou en reformulant, puis régénère seulement cette réplique.
 - Vérifie le rendu avec `earshot` s'il est disponible (`describe`, `measure`). Tu ne peux pas écouter toi-même.
